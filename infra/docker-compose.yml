@@ -1,0 +1,12 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: co2
+      POSTGRES_USER: co2
+      POSTGRES_PASSWORD: co2
+    ports: ["5432:5432"]
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+volumes:
+  dbdata:
